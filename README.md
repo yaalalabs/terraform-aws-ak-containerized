@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-aws-ak-containerized`](https://github.com/open-agent-kernel/terraform-aws-ak-containerized); registry source `open-agent-kernel/ak-containerized/aws`. This repository is archived and gets no new versions.
+
 # AWS Containerized Deployment
 
 Scalable, production-ready deployment of Open Agent Kernel (OAK) on AWS using ECS Fargate with optional queue-based processing and auto-scaling.
